@@ -1,0 +1,39 @@
+{
+  "description": "DSH 侧栏临时会话：点一次就是全新干净对话，保留最近 10 次，旧的自动归档并真删本地文件（当前/运行中永不删）。",
+  "dsh": {
+    "client": {
+      "immediately": true,
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "homepage": "https://github.com/deepseek-ai/deepseek-harness",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "temporary-chat",
+    "session"
+  ],
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "name": "dsh-temp-chat",
+  "type": "module",
+  "version": "0.6.0"
+}
