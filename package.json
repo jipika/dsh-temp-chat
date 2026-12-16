@@ -21,7 +21,8 @@
     "lib/index.js",
     "lib/client.js",
     "README.md",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "homepage": "https://github.com/deepseek-ai/deepseek-harness",
   "keywords": [
@@ -33,7 +34,11 @@
   ],
   "license": "MIT",
   "main": "./lib/index.js",
-  "name": "dsh-temp-chat",
+  "name": "@jipika/dsh-temp-chat",
   "type": "module",
-  "version": "0.6.0"
+  "version": "0.6.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-temp-chat.git"
+  }
 }

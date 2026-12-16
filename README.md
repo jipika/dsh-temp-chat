@@ -49,7 +49,7 @@
 ```bash
 # 1. 链进本地插件目录（或直接改 ~/.dsh/local-plugins/dsh-temp-chat 后重启）
 mkdir -p ~/.dsh/local-plugins
-cp -r /Users/lixiongwei/Documents/deepseek/dsh-temp-chat ~/.dsh/local-plugins/dsh-temp-chat
+cp -r ~/Documents/deepseek/dsh-temp-chat ~/.dsh/local-plugins/dsh-temp-chat
 # 2. profile 链接（按现有风格追加一行）
 # ~/.dsh/profiles/desktop/package.json dependencies 加：
 #   "dsh-temp-chat": "link:../../local-plugins/dsh-temp-chat",
